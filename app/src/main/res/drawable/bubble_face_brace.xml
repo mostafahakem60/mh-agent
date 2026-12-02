@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MH Agent Cyber Visor floating orb (brace / near dismiss target) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+
+    <path android:pathData="M28,3.5A24.5,24.5 0,1 1,27.99 3.5Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="28"
+                android:centerY="22"
+                android:gradientRadius="30"
+                android:startColor="#3B1528"
+                android:centerColor="#1E0E20"
+                android:endColor="#0A0712" />
+        </aapt:attr>
+    </path>
+
+    <path
+        android:pathData="M28,4.8A23.2,23.2 0,1 1,27.99 4.8Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#F59E0B"
+        android:strokeWidth="2.4" />
+
+    <path
+        android:pathData="M13.5,22.5Q13.5,18.5 18,18.5L38,18.5Q42.5,18.5 42.5,22.5L42.5,29.5Q42.5,34 37.5,34L18.5,34Q13.5,34 13.5,29.5Z"
+        android:fillColor="#0D0812"
+        android:strokeColor="#88F59E0B"
+        android:strokeWidth="1.1" />
+
+    <!-- Expressive >< cyber chevrons -->
+    <path
+        android:pathData="M18.5,23.5L24,26.2L18.5,29"
+        android:fillColor="#00000000"
+        android:strokeColor="#FBBF24"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M37.5,23.5L32,26.2L37.5,29"
+        android:fillColor="#00000000"
+        android:strokeColor="#FBBF24"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <path
+        android:pathData="M23,39.5Q28,36.8 33,39.5"
+        android:fillColor="#00000000"
+        android:strokeColor="#F59E0B"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round" />
+</vector>

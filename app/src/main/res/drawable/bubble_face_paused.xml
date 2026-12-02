@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MH Agent Cyber Visor floating orb (paused / standby state) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+
+    <path android:pathData="M28,3.5A24.5,24.5 0,1 1,27.99 3.5Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="26"
+                android:centerY="20"
+                android:gradientRadius="30"
+                android:startColor="#1A2035"
+                android:centerColor="#0F1424"
+                android:endColor="#070912" />
+        </aapt:attr>
+    </path>
+
+    <path
+        android:pathData="M28,4.8A23.2,23.2 0,1 1,27.99 4.8Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#6664748B"
+        android:strokeWidth="2.0" />
+
+    <path
+        android:pathData="M13.5,23Q13.5,19 18,19L38,19Q42.5,19 42.5,23L42.5,29.5Q42.5,34 37.5,34L18.5,34Q13.5,34 13.5,29.5Z"
+        android:fillColor="#090C16"
+        android:strokeColor="#4494A3B8"
+        android:strokeWidth="1.0" />
+
+    <!-- Calm sleeping horizontal visor crescents -->
+    <path
+        android:pathData="M18,26.2Q21.5,28.8 25,26.2"
+        android:fillColor="#00000000"
+        android:strokeColor="#7DD3FC"
+        android:strokeWidth="2.3"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M31,26.2Q34.5,28.8 38,26.2"
+        android:fillColor="#00000000"
+        android:strokeColor="#7DD3FC"
+        android:strokeWidth="2.3"
+        android:strokeLineCap="round" />
+
+    <!-- Standby pause bars -->
+    <path
+        android:pathData="M26,38.2L26,41.8M30,38.2L30,41.8"
+        android:fillColor="#00000000"
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round" />
+</vector>

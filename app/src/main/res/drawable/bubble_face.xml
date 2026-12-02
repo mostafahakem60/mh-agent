@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MH Agent Cyber Visor floating orb (idle state) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+
+    <!-- Outer obsidian sphere -->
+    <path android:pathData="M28,3.5A24.5,24.5 0,1 1,27.99 3.5Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="24"
+                android:centerY="18"
+                android:gradientRadius="32"
+                android:startColor="#1E2952"
+                android:centerColor="#0F1631"
+                android:endColor="#070B19" />
+        </aapt:attr>
+    </path>
+
+    <!-- Outer neon cyan-to-violet ring -->
+    <path
+        android:pathData="M28,4.8A23.2,23.2 0,1 1,27.99 4.8Z"
+        android:fillColor="#00000000"
+        android:strokeWidth="2.2">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="8"
+                android:startY="8"
+                android:endX="48"
+                android:endY="48"
+                android:startColor="#00E5FF"
+                android:centerColor="#6366F1"
+                android:endColor="#A855F7" />
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle inner circuit ring -->
+    <path
+        android:pathData="M28,8.5A19.5,19.5 0,1 1,27.99 8.5Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#3338BDF8"
+        android:strokeWidth="0.9" />
+
+    <!-- Top glossy glass reflection -->
+    <path
+        android:pathData="M14,15C17.5,10.2 22.4,8 28,8C33.6,8 38.5,10.2 42,15C38.2,12.7 33.3,11.5 28,11.5C22.7,11.5 17.8,12.7 14,15Z"
+        android:fillColor="#2EFFFFFF" />
+
+    <!-- Cybernetic visor housing -->
+    <path
+        android:pathData="M13.5,22.5Q13.5,18.5 18,18.5L38,18.5Q42.5,18.5 42.5,22.5L42.5,29.5Q42.5,34 37.5,34L31.5,34L28,31.8L24.5,34L18.5,34Q13.5,34 13.5,29.5Z"
+        android:fillColor="#090D1D"
+        android:strokeColor="#6600E5FF"
+        android:strokeWidth="1.1" />
+
+    <!-- Glowing cyan left eye -->
+    <path
+        android:pathData="M17.5,24.2Q17.5,22 20,22L23.5,22Q25.8,22 25.8,24.2L25.8,27.6Q25.8,29.8 23.5,29.8L20,29.8Q17.5,29.8 17.5,27.6Z"
+        android:fillColor="#00E5FF" />
+    <path
+        android:pathData="M19,23.6A1.1,1.1 0,1 1,18.99 23.6Z"
+        android:fillColor="#E0FFFF" />
+
+    <!-- Glowing cyan right eye -->
+    <path
+        android:pathData="M30.2,24.2Q30.2,22 32.5,22L36,22Q38.5,22 38.5,24.2L38.5,27.6Q38.5,29.8 36,29.8L32.5,29.8Q30.2,29.8 30.2,27.6Z"
+        android:fillColor="#00E5FF" />
+    <path
+        android:pathData="M31.8,23.6A1.1,1.1 0,1 1,31.79 23.6Z"
+        android:fillColor="#E0FFFF" />
+
+    <!-- Subtle MH neural chin pulse line -->
+    <path
+        android:pathData="M21.5,39.2L25.5,39.2L28,37.4L30.5,39.2L34.5,39.2"
+        android:fillColor="#00000000"
+        android:strokeColor="#A855F7"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
