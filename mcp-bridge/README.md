@@ -1,6 +1,6 @@
 # MH Agent phone bridge (stdio)
 
-**This needs the free MH Agent app on your Android phone: [download the APK](https://t.me/editortrue/releases/latest/download/mh-agent.apk) or see [MH Agent on GitHub](https://t.me/editortrue).** MH Agent lets AI agents read your screen, tap and type, and asks before anything risky. No root, no adb.
+**This needs the MH Agent app on your Android phone.** MH Agent lets AI agents read your screen, tap and type, and asks before anything risky. No root, no adb.
 
 MH Agent's phone tools (read the screen, tap, type, scroll, open apps, screenshots, notifications, the background browser…) are an MCP server inside the MH Agent app on your Android phone. This bridge speaks MCP over stdio and passes every request on to MH Agent, for any MCP client that starts servers as a command. It has no dependencies (Node 18+).
 

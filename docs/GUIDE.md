@@ -263,9 +263,3 @@ MH Agent accessibility service ◄──── MCP over http://127.0.0.1:8765/mc
 - **Tips per app.** When an app or site costs an agent time (a button that needs a second tap, a field that only takes a paste), it can note that in `~/.MHAgent/tips/<app or site>.md` in MH Agent's Linux. MH Agent shows the note the first time that app or site comes up in a chat. The notes stay on your phone; delete them there if you like.
 - **MH Agent's Linux** is a small Alpine Linux that MH Agent downloads into its own storage (4 MB) and runs with [proot](https://proot-me.github.io/), which ships inside the APK. Claude Code installs there with Anthropic's official installer, Antigravity with Google's, Grok with xAI's; Codex, OpenCode, Copilot and Pi from npm (Copilot's own executable doesn't run under proot, so MH Agent runs the JavaScript package it unpacks on Node).
 - Your message goes to the agent in MH Agent's Linux, which uses those tools and streams its progress back to the app.
-
-## Developer Credits
-
-- **Developer (المطور):** محمود عادل (Mahmoud Adel)
-- **Telegram:** [@editortrue](https://t.me/editortrue)
-- **YouTube:** [youtube.com/@editortrue](https://youtube.com/@editortrue)

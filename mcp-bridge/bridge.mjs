@@ -25,7 +25,7 @@ const BASE = new URL(process.env.BUDDY_URL || "http://127.0.0.1:8765");
 const URL_ = new URL(BASE.pathname === "/" || BASE.pathname === "" ? "/mcp" : BASE.pathname, BASE).href;
 const LOCAL = ["127.0.0.1", "localhost", "[::1]"].includes(BASE.hostname);
 const ENV_TOKEN = (process.env.BUDDY_TOKEN || "").replace(/^Bearer\s+/i, "");
-const GET_BUDDY = "Buddy is a free Android app, https://github.com/ghorbelhamdi/buddy-android (APK: https://github.com/ghorbelhamdi/buddy-android/releases/latest/download/buddy.apk)";
+const GET_BUDDY = "Make sure the MH Agent Android app is installed and running on your phone.";
 const TIMEOUT_MS = 10 * 60_000; // an approval card can wait for the user
 const PAIR_TIMEOUT_MS = 6 * 60_000; // Buddy's pairing card waits 5 minutes
 const TOOLS = JSON.parse(readFileSync(new URL("./tools.json", import.meta.url), "utf8"));

@@ -2,7 +2,7 @@
 
 *Last updated: November 2026*
 
-MH Agent is an Android AI assistant app developed by Mahmoud Adel (`@editortrue`). It lets an AI agent of your choice (OpenCode (default), Codex, Antigravity, Grok, Copilot or Pi) use your phone's apps for you. This policy explains what data MH Agent handles.
+MH Agent is an Android AI assistant app. It lets an AI agent of your choice (OpenCode (default), Codex, Antigravity, Grok, Copilot or Pi) use your phone's apps for you. This policy explains what data MH Agent handles.
 
 ## MH Agent has no servers
 
@@ -73,9 +73,3 @@ Every permission MH Agent asks for, why, and what happens without it:
 ## Children
 
 MH Agent is not directed at children under 13.
-
-## Developer and contact
-
-MH Agent is developed by Mahmoud Adel (`@editortrue`).
-- Telegram: https://t.me/editortrue
-- YouTube: https://youtube.com/@editortrue

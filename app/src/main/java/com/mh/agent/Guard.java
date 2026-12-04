@@ -557,7 +557,7 @@ final class Guard {
      */
     static boolean allowable(android.content.Context c, String pkg) {
         return pkg != null && !NEVER_ALLOWED.matcher(pkg).find() && !moneyApp(c, pkg)
-                && !BuildInfo.class.getPackage().getName().equals(pkg);
+                && !c.getPackageName().equals(pkg);
     }
 
     /**
@@ -649,7 +649,7 @@ final class Guard {
     /** Is this MH Agent's own UI (its screens, the bubble, its approval card)? */
     static boolean isMhAgent(AccessibilityNodeInfo n) {
         return n != null && n.getPackageName() != null
-                && BuildInfo.class.getPackage().getName().contentEquals(n.getPackageName());
+                && MhApp.pkg().contentEquals(n.getPackageName());
     }
 
     /**

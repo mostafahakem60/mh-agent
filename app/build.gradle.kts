@@ -18,7 +18,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.mh.agent"
+        applicationId = "mhagent.agy"
         minSdk = 30
         targetSdk = 36
         versionCode = appVersionCode
@@ -29,6 +29,12 @@ android {
     // Without them, assembleRelease produces an unsigned APK.
     val keystorePath = System.getenv("BUDDY_KEYSTORE")
     signingConfigs {
+        create("debugConfig") {
+            storeFile = file("${rootDir}/debug.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
         if (keystorePath != null) {
             create("release") {
                 storeFile = file(keystorePath)
@@ -45,6 +51,9 @@ android {
     }
 
     buildTypes {
+        debug {
+            signingConfig = signingConfigs.getByName("debugConfig")
+        }
         release {
             isMinifyEnabled = false
             vcsInfo.include = false

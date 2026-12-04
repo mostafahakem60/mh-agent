@@ -39,7 +39,7 @@ import java.util.concurrent.Executors;
  * how far it is and can cancel.
  */
 final class LinuxFiles {
-    static final String ACTION_CANCEL = "com.mh.agent.CANCEL_LINUX_FILES";
+    static final String ACTION_CANCEL = "mhagent.agy.CANCEL_LINUX_FILES";
     private static final String TAG = "linux_files";
     /** Room left over on the phone after a file whose size is known: Android and MH Agent need some too. */
     private static final long SPARE = 64L * 1024 * 1024;

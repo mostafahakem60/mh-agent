@@ -885,7 +885,7 @@
     <string name="settings_tools_sub">خوادم MCP، المهارات، أدوات الهاتف لطرفيات أخرى، Remote Control، ‏SSH</string>
     <string name="settings_appearance_sub">فاتح أو داكن، لون التمييز، السطح، مظهر MH Agent</string>
     <string name="settings_about">النسخ الاحتياطي وحول</string>
-    <string name="settings_about_sub">النسخ الاحتياطي والنقل، المساعدة، فحص التطبيق، حقوق المطور</string>
+    <string name="settings_about_sub">النسخ الاحتياطي والنقل، المساعدة، فحص التطبيق</string>
 
     <!-- Settings screen: the setup checklist card (5 steps). -->
     <string name="setup_card_title">الإعداد</string>
@@ -1494,10 +1494,6 @@
     <string name="check_open_settings">فتح الإعدادات</string>
     <string name="check_copy">نسخ التقرير</string>
     <string name="check_copied">تم نسخ التقرير</string>
-    <string name="check_report">التواصل مع المطور عبر تيليجرام</string>
-    <string name="check_report_title">تقرير الفحص</string>
-    <string name="check_report_text">ينسخ هذا تقرير الفحص إلى الحافظة ويفتح قناة المطور على تيليجرام (@editortrue) لإرساله. لا تُضمَّن المحادثات ولا نص الشاشة ولا الإشعارات أبدًا.</string>
-    <string name="check_report_open">فتح تيليجرام</string>
     <plurals name="check_failed">
         <item quantity="zero">لم يفشل أي فحص</item>
         <item quantity="one">فشل فحص واحد</item>
@@ -1577,7 +1573,7 @@
     <string name="chat_earlier_gone">لم تعد الرسائل الأقدم محفوظة: تحتفظ المحادثة بآخر %1$d رسالة.</string>
     <string name="rules_recheck">التحقق مرة أخرى</string>
     <string name="setup_help">المساعدة</string>
-    <string name="setup_help_info">القناة الرسمية والدعم عبر تيليجرام (@editortrue). يمكنك أيضًا سؤال أي وكيل عن طريقة عمل MH Agent.</string>
+    <string name="setup_help_info">يمكنك سؤال أي وكيل عن طريقة عمل MH Agent، أو فتح فحص MH Agent لتشخيص المشكلات.</string>
     <string name="signin_api_key">استخدام مفتاح API بدلًا من ذلك</string>
     <string name="signin_api_base_bad">أدخل عنوانًا يبدأ بـ https://‏ (أو http://‏ على هذا الهاتف أو على شبكتك الخاصة)</string>
     <string name="account_plan_api_key_at">يعمل عبر %1$s</string>
@@ -2619,14 +2615,6 @@
     <string name="team_change_options">تغيير الفريق</string>
     <string name="team_note_changed">تم تغيير الفريق: %1$s مع %2$s</string>
     <string name="team_open_panel">عرض الفريق</string>
-    <string name="credits_title">حقوق المطور</string>
-    <string name="credits_developer">المطور</string>
-    <string name="credits_developer_name">محمود عادل</string>
-    <string name="credits_telegram">قناة تيليجرام</string>
-    <string name="credits_telegram_handle">@editortrue · t.me/editortrue</string>
-    <string name="credits_youtube">قناة يوتيوب</string>
-    <string name="credits_youtube_handle">@editortrue · youtube.com/@editortrue</string>
-    <string name="credits_footer">جميع الحقوق محفوظة © المطور محمود عادل (@editortrue)</string>
     <string name="main_hero_subtitle">وكيلك الذكي لكل شيء على هاتفك</string>
 
     <string name="privacy_title">سياسة الخصوصية</string>
@@ -2718,9 +2706,6 @@
     <string name="sys_linux">محرك MHAgent</string>
     <string name="power_clean_cache">🧹 تنظيف الملفات المؤقتة وتسريع التطبيق</string>
     <string name="power_clean_done">تم تنظيف الملفات المؤقتة بنجاح (تم توفير %1$s)!</string>
-
-    <string name="power_sec_dev">حقوق المطور الرسمي</string>
-    <string name="power_dev_bio">تم تطوير تطبيق MH Agent بواسطة المطور محمود عادل (@editortrue). تابع القنوات الرسمية على تيليجرام ويوتيوب.</string>
 
     <string name="home_rocket_on">الصاروخ: مفعّل</string>
     <string name="home_rocket_off">الصاروخ: متوقف</string>

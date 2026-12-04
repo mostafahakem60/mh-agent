@@ -1,4 +1,4 @@
-• MH Agent 1.0.0 — Initial release by Developer Mahmoud Adel (@editortrue)
+• MH Agent 1.0.0 — Initial release
 • Multiple customizable cybernetic floating bubble icons + custom picture/GIF support
 • Built-in Privacy Policy and guided Android 13+ Restricted Settings Accessibility unlocker
 • Multi-agent AI phone control (OpenCode (default), Codex, Antigravity, Grok, Copilot, Pi & local models)

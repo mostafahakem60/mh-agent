@@ -255,7 +255,7 @@
 
         <provider
             android:name=".FilesProvider"
-            android:authorities="com.mh.agent.files"
+            android:authorities="mhagent.agy.files"
             android:exported="false"
             android:grantUriPermissions="true" />
 

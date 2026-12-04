@@ -1,14 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.ghorbelhamdi/buddy-phone-bridge",
-  "title": "Buddy phone tools",
-  "description": "Android phone tools for AI agents (read the screen, tap, type, open apps), served by the Buddy app.",
-  "repository": {
-    "url": "https://github.com/ghorbelhamdi/buddy-android",
-    "source": "github",
-    "subfolder": "mcp-bridge"
-  },
-  "websiteUrl": "https://ghorbelhamdi.github.io/buddy-android/",
+  "name": "mhagent-phone-bridge",
+  "title": "MH Agent phone tools",
+  "description": "Android phone tools for AI agents (read the screen, tap, type, open apps), served by the MH Agent app.",
   "version": "1.3.0",
   "packages": [
     {

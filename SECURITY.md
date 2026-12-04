@@ -4,7 +4,7 @@ MH Agent lets AI agents use your phone, so its approval rules are its most impor
 
 ## Reporting a vulnerability
 
-Found a way for an agent to act without your approval, to approve for you, or to reach MH Agent's phone tools without its token? Please don't post it publicly. Use [private vulnerability reporting](https://t.me/editortrue/security/advisories/new) instead.
+Found a way for an agent to act without your approval, to approve for you, or to reach MH Agent's phone tools without its token? Please don't post it publicly; report it privately instead.
 
 Helpful details: your MH Agent version (GitHub or Play), the agent and model, what you asked, and the steps that let the agent get around the approval.
 

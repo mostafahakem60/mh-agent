@@ -38,7 +38,6 @@ import static com.mh.agent.Ui.*;
  * - Smart Clipboard AI Studio (Summarize, Translate, Polish, Explain Code)
  * - Built-in Power Prompt Library + Unlimited User Custom Prompts
  * - Live Phone/RAM/Battery/Storage/Linux Dashboard + 1-Tap Temp Cache Cleaner
- * - Developer Mahmoud Adel (@editortrue) Official Links
  */
 public class PowerHubActivity extends Screen {
     private LinearLayout content;
@@ -348,28 +347,6 @@ public class PowerHubActivity extends Screen {
         });
         sysCard.addView(cleanBtn, clp);
         content.addView(sysCard, topGap(8));
-
-        // 6. Developer Credits Card (Mahmoud Adel · @editortrue)
-        content.addView(sectionHeader(R.drawable.ms_auto_awesome, getString(R.string.power_sec_dev)));
-        LinearLayout devCard = cardBox();
-        devCard.setPaddingRelative(dp(this, 14), dp(this, 14), dp(this, 14), dp(this, 14));
-        devCard.addView(title(this, getString(R.string.credits_developer_name), 16));
-        TextView devSub = text(this, getString(R.string.power_dev_bio), 13, MUTED);
-        devSub.setPaddingRelative(0, dp(this, 4), 0, dp(this, 12));
-        devCard.addView(devSub);
-
-        LinearLayout links = row(this);
-        Button tg = button(this, "Telegram · @editortrue", true);
-        tg.setOnClickListener(v -> openUrl("https://t.me/editortrue"));
-        links.addView(tg, new LinearLayout.LayoutParams(0, dp(this, 44), 1f));
-
-        Button yt = button(this, "YouTube · @editortrue", false);
-        yt.setOnClickListener(v -> openUrl("https://youtube.com/@editortrue"));
-        LinearLayout.LayoutParams ytp = new LinearLayout.LayoutParams(0, dp(this, 44), 1f);
-        ytp.setMarginStart(dp(this, 8));
-        links.addView(yt, ytp);
-        devCard.addView(links, full());
-        content.addView(devCard, topGap(8));
     }
 
     private static String[][] personaOptions(Context c) {
@@ -712,12 +689,5 @@ public class PowerHubActivity extends Screen {
         if (b < 1024) return b + " B";
         if (b < 1024 * 1024) return String.format(Locale.US, "%.1f KB", b / 1024.0);
         return String.format(Locale.US, "%.1f MB", b / (1024.0 * 1024.0));
-    }
-
-    private void openUrl(String url) {
-        try {
-            startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)));
-        } catch (Exception ignored) {
-        }
     }
 }

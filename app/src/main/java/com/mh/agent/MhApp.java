@@ -20,6 +20,10 @@ public class MhApp extends Application {
         return ctx;
     }
 
+    static String pkg() {
+        return ctx != null ? ctx.getPackageName() : "mhagent.agy";
+    }
+
     /** String resource id in the app's language, formatted with args if there are any. */
     static String str(int id, Object... args) {
         return args.length == 0 ? ctx.getString(id) : ctx.getString(id, args);

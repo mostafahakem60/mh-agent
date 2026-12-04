@@ -42,7 +42,7 @@ import java.util.concurrent.Executors;
  * MH Agent's Linux.
  */
 final class CodexLive {
-    static final String ACTION_END = "com.mh.agent.END_LIVE";
+    static final String ACTION_END = "mhagent.agy.END_LIVE";
     /** Marks the voice's own lines in the chat (the agent's replies have none). */
     static final String VOICE_MARK = "🔊 ";
     private static final String AGENT = "[Phone agent] ";
@@ -50,8 +50,7 @@ final class CodexLive {
     private static final long CONNECT_MS = 30_000, IDLE_MS = 5 * 60_000;
     /** No new words for this long after the user spoke: they're done, even if the call hasn't said so yet. */
     private static final long PAUSE_MS = 2_500;
-    private static final String PROMPT = "You are only the voice of MH Agent (developed by Developer Mahmoud Adel / "
-            + "المطور محمود عادل, @editortrue on Telegram and YouTube), an assistant that operates the user's "
+    private static final String PROMPT = "You are only the voice of MH Agent, an assistant that operates the user's "
             + "Android phone. You don't decide or do anything yourself: everything the user says goes to MH Agent's phone "
             + "agent automatically, and the agent does the work and gives the answers. So when the user asks for "
             + "something, don't answer it and never say it's done; call remain_silent, or say only a very short "

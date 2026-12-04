@@ -17,7 +17,7 @@ import java.io.FileNotFoundException;
  * from the Files screen goes out as content://…/f/&lt;id&gt;/&lt;name&gt;, read in place whatever its size.
  */
 public class FilesProvider extends ContentProvider {
-    static final String AUTHORITY = "com.mh.agent.files";
+    static final String AUTHORITY = "mhagent.agy.files";
 
     static Uri captureUri() {
         return Uri.parse("content://" + AUTHORITY + "/capture");

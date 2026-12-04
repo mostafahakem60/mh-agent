@@ -3,14 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://t.me/editortrue"><img src="https://img.shields.io/badge/Telegram-@editortrue-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram @editortrue"></a>
-  <a href="https://youtube.com/@editortrue"><img src="https://img.shields.io/badge/YouTube-@editortrue-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube @editortrue"></a>
   <img src="https://img.shields.io/badge/Android-11%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 11+">
 </p>
 
 # MH Agent
-
-**تطوير وحقوق المطور: محمود عادل (Mahmoud Adel)** · [Telegram (@editortrue)](https://t.me/editortrue) · [YouTube (@editortrue)](https://youtube.com/@editortrue)
 
 **A floating chat bubble that lets OpenCode (default), Codex, Antigravity, Grok, Copilot or Pi use your Android phone.**
 
@@ -18,7 +14,7 @@ Type or say what you want, like "reply to Sam that I'm running late" or "add a S
 
 It runs inside the app, on your own plan: [OpenCode](https://opencode.ai) (default, with free models and no account needed), Codex with your ChatGPT plan, Google's [Antigravity CLI](https://antigravity.google) with your Google account, xAI's [Grok Build](https://x.ai/build) with your Google or X account, [GitHub Copilot CLI](https://github.com/github/copilot-cli) with your GitHub Copilot plan (Copilot Free works too), [Pi](https://pi.dev) with the plan or API key you connect to it, or [OpenCode](https://opencode.ai) with its free models and no account at all. No PC, no adb, no root, and no API key needed (you can add keys for other services, such as DeepSeek or OpenRouter, and use them with OpenCode or Codex).
 
-<p align="center"><a href="https://t.me/editortrue"><b>Telegram: @editortrue</b></a> · <a href="https://youtube.com/@editortrue"><b>YouTube: @editortrue</b></a> · Android 11+, 64-bit</p>
+<p align="center">Android 11+, 64-bit</p>
 
 <div align="center">
 
@@ -137,7 +133,6 @@ Bug reports, ideas and translation fixes are welcome: see [CONTRIBUTING.md](CONT
 ## For developers
 
 ```
-git clone --recurse-submodules https://t.me/editortrue.git
 ./gradlew assembleRelease     # Android Studio / Gradle
 ./build.sh                    # on the phone in Termux, no Gradle → build/mh-agent-release.apk
 ```

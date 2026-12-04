@@ -1259,7 +1259,7 @@
     <string name="settings_tools_sub">MCP servers, skills, phone tools for other terminals, Remote Control, SSH</string>
     <string name="settings_appearance_sub">Light or dark, accent colour, surface, MH Agent\'s look</string>
     <string name="settings_about">Backup and about</string>
-    <string name="settings_about_sub">Backup and move, help, Check MH Agent, developer credits</string>
+    <string name="settings_about_sub">Backup and move, help, Check MH Agent</string>
 
     <!-- Settings screen: the setup checklist card (5 steps). -->
     <!-- Title of the setup checklist card (noun). -->
@@ -2114,10 +2114,6 @@
     <string name="check_open_settings">Open settings</string>
     <string name="check_copy">Copy report</string>
     <string name="check_copied">Report copied</string>
-    <string name="check_report">Contact developer on Telegram</string>
-    <string name="check_report_title">Diagnostic report</string>
-    <string name="check_report_text">This copies your diagnostic report and opens the developer\'s Telegram (@editortrue) so you can send it. Chats, screen text and notifications are never included.</string>
-    <string name="check_report_open">Open Telegram</string>
     <plurals name="check_failed">
         <item quantity="one">%1$d check failed</item>
         <item quantity="other">%1$d checks failed</item>
@@ -2224,7 +2220,7 @@
     <!-- Button in a notification rule's chat: the agent looks at that conversation again now, for messages that came without a notification. Keep short. -->
     <string name="rules_recheck">Check again</string>
     <string name="setup_help">Help</string>
-    <string name="setup_help_info">Official channel and support on Telegram (@editortrue). You can also ask any agent how MH Agent works.</string>
+    <string name="setup_help_info">You can ask any agent how MH Agent works, or open Settings → Check MH Agent to diagnose issues.</string>
     <string name="signin_api_key">Use an API key instead</string>
     <string name="signin_api_base_bad">Enter an address that starts with https:// (or http:// on this phone or your own network)</string>
     <string name="account_plan_api_key_at">Runs on %1$s</string>
@@ -3252,18 +3248,8 @@
     <string name="team_note_changed">Team changed: %1$s with %2$s</string>
     <string name="team_open_panel">Show the team</string>
 
-    <!-- MH Agent: the only rights/credits shown in the app (developer and his channels). -->
-    <string name="credits_title">Developer Credits</string>
-    <string name="credits_developer">Developer</string>
-    <string name="credits_developer_name">محمود عادل (Mahmoud Adel)</string>
-    <string name="credits_telegram">Telegram Channel</string>
-    <string name="credits_telegram_handle">@editortrue · t.me/editortrue</string>
-    <string name="credits_youtube">YouTube Channel</string>
-    <string name="credits_youtube_handle">@editortrue · youtube.com/@editortrue</string>
-
     <!-- MH Agent home: the tagline under the app name on the hero banner. -->
     <string name="main_hero_subtitle">Your AI agent for everything on your phone</string>
-    <string name="credits_footer">All rights reserved © Mahmoud Adel (محمود عادل) · @editortrue</string>
 
     <string name="privacy_title">Privacy policy</string>
     <string name="privacy_info">How MH Agent handles data and permissions on your phone.</string>
@@ -3354,9 +3340,6 @@
     <string name="sys_linux">MHAgent Engine</string>
     <string name="power_clean_cache">🧹 Clean Temp Cache &amp; Speed Up</string>
     <string name="power_clean_done">Cleaned temporary files (%1$s freed)!</string>
-
-    <string name="power_sec_dev">Official Developer</string>
-    <string name="power_dev_bio">MH Agent is developed by Mahmoud Adel (@editortrue). Follow official updates on Telegram &amp; YouTube.</string>
 
     <string name="home_rocket_on">Rocket: ON</string>
     <string name="home_rocket_off">Rocket: OFF</string>

@@ -43,8 +43,8 @@ public class PrivacyActivity extends Screen {
 
         String[][] sections = ar ? SECTIONS_AR : SECTIONS_EN;
         TextView intro = text(this, ar
-                ? "يوضّح هذا المستند كيف يتعامل تطبيق MH Agent (تطوير المطور محمود عادل · @editortrue) مع البيانات والأذونات على هاتفك."
-                : "This policy explains what data and permissions MH Agent (developed by Mahmoud Adel · @editortrue) handles on your phone.",
+                ? "يوضّح هذا المستند كيف يتعامل تطبيق MH Agent مع البيانات والأذونات على هاتفك."
+                : "This policy explains what data and permissions MH Agent handles on your phone.",
                 14, MUTED);
         body.addView(intro, full());
 
@@ -62,31 +62,6 @@ public class PrivacyActivity extends Screen {
             lp.topMargin = dp(this, 12);
             body.addView(card, lp);
         }
-
-        LinearLayout contact = column(this);
-        contact.setBackground(rounded(this, CARD, 18));
-        contact.setPaddingRelative(dp(this, 16), dp(this, 14), dp(this, 16), dp(this, 14));
-        contact.addView(title(this, ar ? "المطور والتواصل" : "Developer & Contact", 15));
-        TextView dev = text(this, ar
-                ? "تم تطوير MH Agent بواسطة المطور محمود عادل (@editortrue)."
-                : "MH Agent is developed by Mahmoud Adel (@editortrue).", 13, MUTED);
-        LinearLayout.LayoutParams dp1 = full();
-        dp1.topMargin = dp(this, 6);
-        contact.addView(dev, dp1);
-
-        TextView tg = text(this, "Telegram: t.me/editortrue", 14, ACCENT_TEXT);
-        tg.setPaddingRelative(0, dp(this, 8), 0, dp(this, 4));
-        tg.setOnClickListener(v -> openLink(this, "https://t.me/editortrue"));
-        contact.addView(tg, full());
-
-        TextView yt = text(this, "YouTube: youtube.com/@editortrue", 14, ACCENT_TEXT);
-        yt.setPaddingRelative(0, dp(this, 4), 0, dp(this, 2));
-        yt.setOnClickListener(v -> openLink(this, "https://youtube.com/@editortrue"));
-        contact.addView(yt, full());
-
-        LinearLayout.LayoutParams clp = full();
-        clp.topMargin = dp(this, 12);
-        body.addView(contact, clp);
 
         FrameLayout frame = new FrameLayout(this);
         frame.setBackgroundColor(BG);

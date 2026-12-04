@@ -32,11 +32,10 @@ import static com.mh.agent.Ui.*;
 
 /**
  * Settings → Check MH Agent: tests each part live (off the main thread, each with a short timeout) and says what's wrong
- * in a sentence, with a button that fixes it or opens the right settings. The report (to copy, or to start a GitHub
- * bug report with) holds versions and results only: never chats, screen text or notifications.
+ * in a sentence, with a button that fixes it or opens the right settings. The report holds versions and results only:
+ * never chats, screen text or notifications.
  */
 public class CheckActivity extends Screen {
-    private static final String ISSUES = "https://t.me/editortrue";
     /** About what an agent, node and Alpine's packages need to install or update. */
     private static final long SPACE_NEEDED = 1024L * 1024 * 1024;
 
@@ -409,9 +408,6 @@ public class CheckActivity extends Screen {
             Toast.makeText(this, R.string.check_copied, Toast.LENGTH_SHORT).show();
         });
         body.addView(copy, topGap(16));
-        Button bug = button(this, getString(R.string.check_report), false);
-        bug.setOnClickListener(v -> reportBug());
-        body.addView(bug, topGap(8));
     }
 
     private LinearLayout resultRow(Result r) {
@@ -469,21 +465,6 @@ public class CheckActivity extends Screen {
             b.append(r.ok ? "OK    " : "FAIL  ").append(r.name).append(r.detail == null ? "" : ": " + r.detail).append('\n');
         }
         return b.toString();
-    }
-
-    /** Contact developer on Telegram with the check report copied to the clipboard. */
-    private void reportBug() {
-        String extra = "Default agent: " + Account.nameOf(Prefs.backend(this)) + "\nAgents: " + agents()
-                + "\n\nCheck MH Agent:\n" + failures();
-        String shown = getString(R.string.check_report_text) + "\n\n" + phone() + "\nMH Agent " + buddy() + "\n" + extra;
-        confirmSheet(this, getString(R.string.check_report_title), shown, getString(R.string.check_report_open), false, () -> {
-            ClipboardManager cm = getSystemService(ClipboardManager.class);
-            if (cm != null) cm.setPrimaryClip(ClipData.newPlainText("MH Agent Report", report()));
-            try {
-                startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(ISSUES)));
-            } catch (Exception ignored) {
-            }
-        });
     }
 
     private android.view.View divider() {

@@ -321,7 +321,6 @@ public class SetupActivity extends Screen implements Account.Listener, SshServer
             m.addView(r, full());
         }
         addCard(m);
-        creditsSection();
         footer();
     }
 
@@ -1505,13 +1504,8 @@ public class SetupActivity extends Screen implements Account.Listener, SshServer
         hp.addView(text(this, getString(R.string.setup_help_info), 13, MUTED), topGap(2));
         help.addView(hp, weight1());
         help.addView(icon(this, R.drawable.ms_chevron_right, MUTED, 20));
-        help.setOnClickListener(v -> {
-            try {
-                startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(
-                        "https://t.me/editortrue")));
-            } catch (Exception ignored) {
-            }
-        });
+        help.setOnClickListener(v -> messageSheet(this, getString(R.string.setup_help),
+                getString(R.string.setup_help_info), getString(R.string.bubble_close), false, null));
         ex.addView(help, full());
         ex.addView(divider(), lineParams());
         LinearLayout check = listRow(this);
@@ -1547,75 +1541,14 @@ public class SetupActivity extends Screen implements Account.Listener, SshServer
         pwr.setOnClickListener(v -> startActivity(new Intent(this, PowerHubActivity.class)));
         ex.addView(pwr, full());
         addCard(ex);
-        creditsSection();
     }
 
-    /** Developer rights and official channels (Mahmoud Adel · @editortrue). */
-    private void creditsSection() {
-        list.addView(sectionLabel(this, getString(R.string.credits_title)));
-        LinearLayout cred = card();
-
-        LinearLayout dev = listRow(this);
-        dev.setGravity(Gravity.CENTER_VERTICAL);
-        FrameLayout devIc = new FrameLayout(this);
-        devIc.setBackground(rounded(this, ACCENT_SOFT, 12));
-        devIc.addView(icon(this, R.drawable.ms_person, ACCENT_TEXT, 20),
-                new FrameLayout.LayoutParams(dp(this, 20), dp(this, 20), Gravity.CENTER));
-        dev.addView(devIc, new LinearLayout.LayoutParams(dp(this, 38), dp(this, 38)));
-        LinearLayout dt = column(this);
-        dt.setPaddingRelative(dp(this, 12), 0, dp(this, 8), 0);
-        dt.addView(title(this, getString(R.string.credits_developer), 15));
-        dt.addView(text(this, getString(R.string.credits_developer_name), 13, MUTED), topGap(2));
-        dev.addView(dt, weight1());
-        cred.addView(dev, full());
-        cred.addView(divider(), lineParams());
-
-        LinearLayout tg = listRow(this);
-        tg.setGravity(Gravity.CENTER_VERTICAL);
-        FrameLayout tgIc = new FrameLayout(this);
-        tgIc.setBackground(rounded(this, CARD2, 12));
-        tgIc.addView(icon(this, R.drawable.ms_forum, ACCENT_TEXT, 20),
-                new FrameLayout.LayoutParams(dp(this, 20), dp(this, 20), Gravity.CENTER));
-        tg.addView(tgIc, new LinearLayout.LayoutParams(dp(this, 38), dp(this, 38)));
-        LinearLayout tt = column(this);
-        tt.setPaddingRelative(dp(this, 12), 0, dp(this, 8), 0);
-        tt.addView(title(this, getString(R.string.credits_telegram), 15));
-        tt.addView(text(this, getString(R.string.credits_telegram_handle), 13, MUTED), topGap(2));
-        tg.addView(tt, weight1());
-        tg.addView(icon(this, R.drawable.ms_open_in_new, MUTED, 18));
-        tg.setOnClickListener(v -> openUrl("https://t.me/editortrue"));
-        cred.addView(tg, full());
-        cred.addView(divider(), lineParams());
-
-        LinearLayout yt = listRow(this);
-        yt.setGravity(Gravity.CENTER_VERTICAL);
-        FrameLayout ytIc = new FrameLayout(this);
-        ytIc.setBackground(rounded(this, CARD2, 12));
-        ytIc.addView(icon(this, R.drawable.ic_play, ACCENT_TEXT, 20),
-                new FrameLayout.LayoutParams(dp(this, 20), dp(this, 20), Gravity.CENTER));
-        yt.addView(ytIc, new LinearLayout.LayoutParams(dp(this, 38), dp(this, 38)));
-        LinearLayout yt2 = column(this);
-        yt2.setPaddingRelative(dp(this, 12), 0, dp(this, 8), 0);
-        yt2.addView(title(this, getString(R.string.credits_youtube), 15));
-        yt2.addView(text(this, getString(R.string.credits_youtube_handle), 13, MUTED), topGap(2));
-        yt.addView(yt2, weight1());
-        yt.addView(icon(this, R.drawable.ms_open_in_new, MUTED, 18));
-        yt.setOnClickListener(v -> openUrl("https://youtube.com/@editortrue"));
-        cred.addView(yt, full());
-
-        addCard(cred);
-    }
-
-    /** App version and developer copyright notice. */
+    /** App version. */
     private void footer() {
         TextView ver = monoText(this, "MH Agent " + BuildInfo.VERSION + " · " + getPackageName(), 12, MUTED);
         ver.setGravity(Gravity.CENTER);
-        ver.setPaddingRelative(0, dp(this, 20), 0, dp(this, 4));
+        ver.setPaddingRelative(0, dp(this, 20), 0, dp(this, 8));
         list.addView(ver, full());
-        TextView rights = text(this, getString(R.string.credits_footer), 12, MUTED);
-        rights.setGravity(Gravity.CENTER);
-        rights.setPaddingRelative(0, dp(this, 2), 0, dp(this, 8));
-        list.addView(rights, full());
     }
 
     // ------------------------------------------------------------- setup card
@@ -2370,9 +2303,5 @@ public class SetupActivity extends Screen implements Account.Listener, SshServer
     private void openAppInfo(String pkg) {
         if (getPackageName().equals(pkg)) RestrictedAccess.openAppInfoFresh(this);
         else startActivity(new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:" + pkg)));
-    }
-
-    private void openUrl(String url) {
-        Ui.openLink(this, url);
     }
 }

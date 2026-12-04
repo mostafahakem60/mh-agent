@@ -12,9 +12,9 @@ import android.content.Intent;
 public final class HiddenNotice extends BroadcastReceiver {
     private static final String CHANNEL = "bubble_hidden";
     private static final int ID = 1;
-    static final String ACTION_SHOW = "com.mh.agent.SHOW_BUBBLE";
+    static final String ACTION_SHOW = "mhagent.agy.SHOW_BUBBLE";
     /** Resume, on the notice of a bubble hidden while a task was paused (issue #72). */
-    static final String ACTION_RESUME = "com.mh.agent.RESUME_HIDDEN";
+    static final String ACTION_RESUME = "mhagent.agy.RESUME_HIDDEN";
 
     static void show(Context c) {
         show(c, false);

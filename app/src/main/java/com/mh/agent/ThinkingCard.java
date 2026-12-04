@@ -269,7 +269,7 @@ final class ThinkingCard {
         StringBuilder sb = new StringBuilder();
         String title = ses.title == null || ses.title.trim().isEmpty() ? c.getString(R.string.app_name) : ses.title.trim();
         sb.append("# ").append(title).append("\n\n");
-        sb.append("- **App:** MH Agent (by Mahmoud Adel · @editortrue)\n");
+        sb.append("- **App:** MH Agent\n");
         sb.append("- **Agent:** ").append(Account.nameOf(ses.backend));
         if (ses.model != null && !ses.model.isEmpty()) sb.append(" (`").append(ses.model).append("`)");
         sb.append("\n");

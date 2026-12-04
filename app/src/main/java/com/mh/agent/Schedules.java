@@ -262,7 +262,7 @@ public final class Schedules extends BroadcastReceiver {
         return out;
     }
 
-    private static final String ACTION_FIRE = "com.mh.agent.SCHEDULE", CHANNEL = "schedules", TAG = "schedule";
+    private static final String ACTION_FIRE = "mhagent.agy.SCHEDULE", CHANNEL = "schedules", TAG = "schedule";
     /** How long a task waits for MH Agent to be free, or a run for the user to unlock, before giving up. */
     private static final long WAIT_MS = 3600_000L, LOOK_MS = 30_000L, UNLOCK_WAIT_MS = 45_000L;
     private static final Handler main = new Handler(Looper.getMainLooper());
